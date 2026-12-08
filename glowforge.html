@@ -4,64 +4,73 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Glowforge Design & Manufacturing | Joshua Sfura</title>
-  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
-  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
-  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap)" rel="stylesheet">
+  <meta name="description" content="Project case study by Joshua Sfura.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="progress" id="progress"></div>
+
   <header class="nav" id="nav">
     <a href="index.html" class="brand">J<span>.</span>Sfura</a>
     <nav><a href="index.html#projects">Projects</a><a href="index.html#about">About</a><a href="index.html#contact" class="btn btn-sm">Contact</a></nav>
   </header>
-
   <section class="p-hero">
-    <div class="img-slot" style="--img:url('images/glowforge-cover.jpg')" data-parallax="0.2"></div>
+    <div class="img-slot" style="--img:url('images/glowforgepic.webp')" data-parallax="0.2"></div>
     <div class="wrap">
       <a class="back" href="index.html#projects">← All Projects</a>
       <p class="eyebrow">Project 01</p>
       <h1>Glowforge Design &amp; Manufacturing</h1>
     </div>
   </section>
-
-  <section class="meta"><div class="wrap">
-    <div><span>Focus</span><b>Digital Fabrication</b></div>
-    <div><span>Tools</span><b>CAD · Glowforge</b></div>
-    <div><span>Context</span><b>Wheaton College</b></div>
-    <div><span>Role</span><b>Designer &amp; Fabricator</b></div>
-  </div></section>
-
-  <section class="p-sec"><div class="wrap p-cols">
-    <h2 class="reveal">Overview</h2>
-    <div class="reveal">
-      <p>This project covered digital fabrication, CAD, prototyping, design iteration, and manufacturing workflows using a Glowforge laser system.</p>
-      <p class="note">[Add: 2–3 sentences on what you built, the problem it solved, and the constraints.]</p>
-    </div>
-  </div></section>
-
+  <section class="meta"><div class="wrap"><div><span>Focus</span><b>Digital Fabrication</b></div><div><span>Tool</span><b>Glowforge Laser</b></div><div><span>Part</span><b>Engraved Coaster</b></div><div><span>Context</span><b>Wheaton College</b></div></div></section>
   <section class="p-sec alt"><div class="wrap p-cols">
-    <h2 class="reveal">Process</h2>
-    <div class="reveal">
-      <ul>
-        <li><b>Design:</b> [Add: CAD software, key dimensions, design intent.]</li>
-        <li><b>Prototype:</b> [Add: first cut, materials, settings.]</li>
-        <li><b>Iterate:</b> [Add: what failed, what you changed.]</li>
-        <li><b>Manufacture:</b> [Add: final workflow and assembly.]</li>
+    <h2 class="reveal">At a Glance</h2>
+    <div class="reveal prose">
+      <p>I used the Glowforge laser cutter and its software to design and fabricate engraved coasters with my name on them. The project taught me the full laser-cutting workflow, from digital design to material setup, cutting, and inspection.</p>
+      <ul class="facts">
+        <li><b>Tool:</b> Glowforge CO2 laser cutter</li>
+        <li><b>Part:</b> Laser-cut, engraved coaster</li>
+        <li><b>Skills:</b> Design, digital fabrication, process setup, inspection</li>
       </ul>
+      <a class="btn btn-dark" href="Glowforge-Report.docx" download>Download Full Report (Word)</a>
+      <p class="note">Highlighted text in the report marks details to confirm.</p>
     </div>
   </div></section>
-
   <section class="p-sec"><div class="wrap">
-    <div class="gallery">
-      <div class="img-slot g1 reveal" style="--img:url('images/glowforge-1.jpg')"></div>
-      <div class="img-slot g2 reveal" style="--img:url('images/glowforge-2.jpg')"></div>
-      <div class="img-slot g3 reveal" style="--img:url('images/glowforge-3.jpg')"></div>
-    </div>
-    <div class="p-cols">
-      <h2 class="reveal">Takeaways</h2>
-      <div class="reveal"><p class="note">[Add: results, lessons learned, what you'd improve.]</p></div>
-    </div>
+    <article class="report">
+      <p class="eyebrow">Methods Write-Up</p>
+      <h2 class="rtitle">Laser-Cut Coaster Project</h2>
+<h2 class="rh">Introduction</h2>
+<h3 class="rh2">Background on the Glowforge</h3>
+<p>The Glowforge is a desktop CO2 laser cutter and engraver. A sealed glass laser tube produces an invisible infrared beam that mirrors steer across the work area and a lens focuses onto the material. The beam either vaporizes a narrow line to cut through the material or removes a shallow surface layer to engrave it. A camera in the lid lets the user place a design directly on the material in a live preview, and the machine is operated through a browser-based app rather than dedicated desktop software.</p>
+<h3 class="rh2">Specifications and Applications</h3>
+<p>Depending on the model, the Glowforge uses a <mark class="verify">40 to 45 W</mark> laser tube and has a work area of about <mark class="verify">11 in by 19.5 in</mark>, with a maximum material thickness of about <mark class="verify">0.5 in</mark>. It accepts vector files, such as SVG, for cutting and scoring and raster images for engraving, and it can engrave at resolutions up to about <mark class="verify">1000 dpi</mark>. It works well on wood, plywood, acrylic, paper, leather, and fabric, but it cannot cut metal. Common applications include rapid prototyping, enclosures and fixtures, templates, models, signage, and custom consumer products.</p>
+<h2 class="rh">Project Description</h2>
+<h3 class="rh2">The Design</h3>
+<p>The design is a <mark class="verify">4 in by 4 in</mark> square coaster with <mark class="verify">rounded corners</mark> and my name, “Joshua Sfura,” engraved at the center. The outline was defined as a cut path and the lettering as an engrave path, so the whole part came from a single file with two operations.</p>
+<h3 class="rh2">Why a Coaster?</h3>
+<p>A coaster is a good first laser-cutting project because it is simple, flat, and useful, yet it exercises the full workflow: creating a design, assigning cut and engrave operations, choosing material settings, and inspecting the result. Its flat geometry plays to the strengths of a laser cutter, and the engraved name shows the difference between cutting through a material and removing only its surface. Because it is a finished object that can be used right away, flaws in quality are easy to see.</p>
+<h2 class="rh">Methods</h2>
+<p>The coaster was made with the following process:</p>
+<ol class="steps"><li>I created the design in the Glowforge app <mark class="verify">or in vector software and imported it</mark>. I drew the outline and typed my name in a bold font so the engraved strokes would stay legible.</li><li>I assigned the outline as a cut operation and the name as an engrave operation.</li><li>I placed a flat sheet of <mark class="verify">3 mm plywood</mark> on the bed, closed the lid, and used the camera preview to position the design away from the edges and any visible flaws in the material.</li><li>I selected the material setting from the app’s library <mark class="verify">or entered power and speed manually</mark> and reviewed the estimated run time.</li><li>I started the job. The machine engraved the name first and then cut the outline. I stayed with the machine and kept the lid closed during the run.</li><li>When the job finished, I waited for the exhaust fan to clear the fumes, removed the part, wiped away smoke residue with <mark class="verify">a damp cloth</mark>, and inspected the coaster.</li></ol>
+<h2 class="rh">Results</h2>
+<p>The finished coasters had clean outlines and a clear, readable engraved name. As is typical for laser-cut wood, the cut edges were slightly darkened by charring, the cut walls had a very slight taper because the beam narrows with depth, and smoke left light residue on the surface near the engraving, which wiped off. Thin details in the lettering were the least precise feature. <mark class="verify">Confirm these observations and add any damage or loss of precision you actually noticed.</mark> Figure 1 shows the completed part.</p>
+<figure class="fig wide"><div class="img-slot" style="--img:url('images/glowforge1.jpg')" role="img" aria-label="Figure 1. Finished coaster with the name “Joshua Sfura” engraved and cut on the Glowforge."></div><figcaption>Figure 1. Finished coaster with the name “Joshua Sfura” engraved and cut on the Glowforge.</figcaption></figure>
+<h2 class="rh">Discussion and Conclusion</h2>
+<h3 class="rh2">Summary</h3>
+<p>This project introduced the Glowforge laser cutter through the design and fabrication of an engraved coaster. The workflow moved from a digital design to material setup, cutting, and inspection, and it produced a usable part with good detail and clean edges.</p>
+<h3 class="rh2">Strengths and Applications</h3>
+<p>The Glowforge turns a digital file into a physical part in minutes without custom tooling or fixtures. It is precise and repeatable, it handles fine detail, and it works on many common materials. Its camera and app make setup approachable for beginners. In engineering, laser cutters are used for prototypes, enclosures, jigs and templates, scale models, and small production runs.</p>
+<h3 class="rh2">Limitations</h3>
+<p>The Glowforge makes flat, two-dimensional profiles, so any three-dimensional shape needs assembled parts. Its work area and material thickness are limited, and it cannot cut metals or materials that release hazardous fumes. Cut edges show charring and a small kerf taper, which limits tolerance, and each material needs tuned settings. The machine also needs ventilation, constant supervision because of fire risk, and an internet connection to run.</p>
+<h3 class="rh2">Mistakes and Challenges</h3>
+<p>The main challenges were choosing a font and size thick enough to engrave legibly, placing the design with the camera so the cut stayed on the sheet, and making sure the material lay flat so the laser stayed in focus. <mark class="verify">Replace this with the specific mistakes you made and how you fixed them.</mark></p>
+<h3 class="rh2">Value to My Engineering Career</h3>
+<p>Laser cutting is a fast way to turn CAD into physical parts, which supports the rapid prototyping, testing, and iteration at the core of mechanical engineering. Learning what the process can and cannot do builds the design-for-manufacturing mindset of working within tolerances, material limits, and process constraints. I expect to use this skill in future design courses, in project work, and in any role that involves building and testing prototypes.</p>
+    </article>
   </div></section>
 
   <a class="next" href="friction.html"><span>Next Project</span><h3>Static Friction Investigation →</h3></a>

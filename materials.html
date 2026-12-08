@@ -4,63 +4,78 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Materials Strength & Additive Manufacturing | Joshua Sfura</title>
-  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
-  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
-  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap)" rel="stylesheet">
+  <meta name="description" content="Project case study by Joshua Sfura.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="progress" id="progress"></div>
+
   <header class="nav" id="nav">
     <a href="index.html" class="brand">J<span>.</span>Sfura</a>
     <nav><a href="index.html#projects">Projects</a><a href="index.html#about">About</a><a href="index.html#contact" class="btn btn-sm">Contact</a></nav>
   </header>
-
   <section class="p-hero">
-    <div class="img-slot" style="--img:url('images/materials-cover.jpg')" data-parallax="0.2"></div>
+    <div class="img-slot" style="--img:url('images/3Dprint1.jpg')" data-parallax="0.2"></div>
     <div class="wrap">
       <a class="back" href="index.html#projects">← All Projects</a>
       <p class="eyebrow">Project 03</p>
       <h1>Materials Strength &amp; Additive Manufacturing</h1>
     </div>
   </section>
-
-  <section class="meta"><div class="wrap">
-    <div><span>Focus</span><b>Material Behavior</b></div>
-    <div><span>Process</span><b>3D Printing</b></div>
-    <div><span>Variable</span><b>Beam Geometry</b></div>
-    <div><span>Context</span><b>Wheaton College</b></div>
-  </div></section>
-
+  <section class="meta"><div class="wrap"><div><span>Test</span><b>3-Point Bend</b></div><div><span>Infill</span><b>100%</b></div><div><span>Variables</span><b>Shape &amp; Printer</b></div><div><span>Context</span><b>Wheaton College</b></div></div></section>
   <section class="p-sec"><div class="wrap p-cols">
     <h2 class="reveal">Overview</h2>
-    <div class="reveal">
-      <p>An investigation of how 3D-printed beam geometry and material behavior affect strength, supported by engineering analysis.</p>
-      <p class="note">[Add: material(s), printer, beam shapes tested, and the goal.]</p>
+    <div class="reveal prose">
+      <p>This project compared the strength of 3D-printed beams of different shapes, printed on different printers, using a three-point bending test. Every beam was printed at 100% infill, so differences in strength came from geometry and the printing process rather than from the amount of material.</p>
+      <p>The aim was to see how cross-sectional shape and printer affect how much load a beam carries before it breaks.</p>
     </div>
   </div></section>
-
   <section class="p-sec alt"><div class="wrap p-cols">
-    <h2 class="reveal">Method</h2>
-    <div class="reveal">
-      <ul>
-        <li><b>Design:</b> [Add: beam cross-sections and dimensions.]</li>
-        <li><b>Print:</b> [Add: print settings, orientation, infill.]</li>
-        <li><b>Test:</b> [Add: loading method and measurements.]</li>
-        <li><b>Analyze:</b> [Add: calculations and comparison to theory.]</li>
-      </ul>
+    <h2 class="reveal">Background</h2>
+    <div class="reveal prose">
+      <p>In a three-point bend test, a beam rests on two supports and a load is applied at its midpoint until it fails. For a simply supported beam, the maximum bending moment is at midspan:</p>
+      <p class="eq">M = F L / 4 &nbsp;&nbsp;&nbsp; σ = M c / I</p>
+      <p>Here F is the load, L is the support span, c is the distance from the neutral axis to the outer surface, and I is the second moment of area. Two beams with the same amount of material can have very different values of I, which is why shape matters so much.</p>
+      <p>3D-printed parts add another variable: they are built in layers, so strength depends on layer bonding, print orientation, and the printer itself.</p>
     </div>
   </div></section>
-
-  <section class="p-sec"><div class="wrap">
-    <div class="gallery">
-      <div class="img-slot g1 reveal" style="--img:url('images/materials-1.jpg')"></div>
-      <div class="img-slot g2 reveal" style="--img:url('images/materials-2.jpg')"></div>
-      <div class="img-slot g3 reveal" style="--img:url('images/materials-3.jpg')"></div>
+  <section class="p-sec"><div class="wrap"><div class="figs"><figure class="fig hero"><div class="img-slot" style="--img:url('images/3Dprint1.jpg')" role="img" aria-label="A beam after failure in the three-point bend test."></div><figcaption>A beam after failure in the three-point bend test.</figcaption></figure><figure class="fig "><div class="img-slot" style="--img:url('images/ultimaker.webp')" role="img" aria-label="The Ultimaker 3D printer used to print test beams."></div><figcaption>The Ultimaker 3D printer used to print test beams.</figcaption></figure><figure class="fig "><div class="img-slot contain" style="--img:url('images/beam-design.png')" role="img" aria-label="The beam in slicing software, showing how it will be printed."></div><figcaption>The beam in slicing software, showing how it will be printed.</figcaption></figure><figure class="fig "><div class="img-slot contain" style="--img:url('images/beam-dimensions.png')" role="img" aria-label="Cutout showing the beam’s cross-section and dimensions."></div><figcaption>Cutout showing the beam’s cross-section and dimensions.</figcaption></figure></div></div></section>
+  <section class="p-sec"><div class="wrap p-cols">
+    <h2 class="reveal">Method</h2>
+    <div class="reveal prose">
+      <ol class="steps">
+        <li>Designed beams with several cross-sectional shapes in CAD.</li>
+        <li>Prepared each beam in slicing software at 100% infill and reviewed the print layout.</li>
+        <li>Printed the beams on different printers, including the Ultimaker.</li>
+        <li>Supported each beam at two points and applied a load at midspan until it broke, recording the maximum load.</li>
+        <li>Compared results across shapes and printers.</li>
+      </ol>
+      <p class="note">[Add: material, beam dimensions, span length, printer names, and test machine.]</p>
     </div>
-    <div class="p-cols">
-      <h2 class="reveal">Results</h2>
-      <div class="reveal"><p class="note">[Add: which geometry performed best, failure modes, and what you learned.]</p></div>
+  </div></section>
+  <section class="p-sec alt"><div class="wrap p-cols">
+    <h2 class="reveal">Results</h2>
+    <div class="reveal prose">
+      <table class="dtable">
+        <thead><tr><th>Shape</th><th>Printer</th><th>Max Load (N)</th><th>Failure Mode</th></tr></thead>
+        <tbody>
+          <tr><td>[Add]</td><td>[Add]</td><td>[Add]</td><td>[Add]</td></tr>
+          <tr><td>[Add]</td><td>[Add]</td><td>[Add]</td><td>[Add]</td></tr>
+          <tr><td>[Add]</td><td>[Add]</td><td>[Add]</td><td>[Add]</td></tr>
+        </tbody>
+      </table>
+      <p class="note">[Add: which shape and printer performed best, and more photos of the tested beams.]</p>
+    </div>
+  </div></section>
+  <section class="p-sec"><div class="wrap p-cols">
+    <h2 class="reveal">Discussion</h2>
+    <div class="reveal prose">
+      <p>Beam geometry should strongly affect strength because it changes the second moment of area, so a shape that places material farther from the neutral axis resists bending better. Differences between printers point to the effect of print quality, layer adhesion, and calibration.</p>
+      <p>Failures in printed beams often start at layer boundaries or at the tension side of the beam, so print orientation also matters. A fair comparison needs the same material, span, and loading speed for every beam.</p>
+      <p class="note">[Add: your conclusions based on the data, sources of error, and what you would test next.]</p>
     </div>
   </div></section>
 

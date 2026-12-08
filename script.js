@@ -1,4 +1,3 @@
-// Scroll reveal (staggered for siblings)
 const io = new IntersectionObserver((entries) => {
   entries.forEach((e) => {
     if (e.isIntersecting) {
@@ -11,12 +10,10 @@ const io = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 
-// Nav state, progress bar, parallax
 const nav = document.getElementById('nav');
 const bar = document.getElementById('progress');
 const parallax = [...document.querySelectorAll('[data-parallax]')];
 let ticking = false;
-
 function onScroll() {
   const y = window.scrollY;
   const max = document.documentElement.scrollHeight - innerHeight;
@@ -35,7 +32,6 @@ addEventListener('scroll', () => {
 }, { passive: true });
 onScroll();
 
-// Subtle 3D tilt on project cards (desktop only)
 if (matchMedia('(hover:hover)').matches) {
   document.querySelectorAll('.card').forEach((card) => {
     card.addEventListener('mousemove', (e) => {
@@ -47,6 +43,5 @@ if (matchMedia('(hover:hover)').matches) {
     card.addEventListener('mouseleave', () => (card.style.transform = ''));
   });
 }
-
 const yr = document.getElementById('year');
 if (yr) yr.textContent = new Date().getFullYear();

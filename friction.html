@@ -4,18 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Static Friction Investigation | Joshua Sfura</title>
-  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
-  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
-  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap)" rel="stylesheet">
+  <meta name="description" content="Project case study by Joshua Sfura.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="progress" id="progress"></div>
+
   <header class="nav" id="nav">
     <a href="index.html" class="brand">J<span>.</span>Sfura</a>
     <nav><a href="index.html#projects">Projects</a><a href="index.html#about">About</a><a href="index.html#contact" class="btn btn-sm">Contact</a></nav>
   </header>
-
   <section class="p-hero">
     <div class="img-slot" style="--img:url('images/friction-cover.jpg')" data-parallax="0.2"></div>
     <div class="wrap">
@@ -24,44 +25,62 @@
       <h1>Static Friction Investigation</h1>
     </div>
   </section>
-
-  <section class="meta"><div class="wrap">
-    <div><span>Focus</span><b>Experimental Design</b></div>
-    <div><span>Instrument</span><b>Vernier Force Sensor</b></div>
-    <div><span>Context</span><b>Wheaton College</b></div>
-    <div><span>Question</span><b>Incline Safety</b></div>
-  </div></section>
-
+  <section class="meta"><div class="wrap"><div><span>Focus</span><b>Experimental Design</b></div><div><span>Instrument</span><b>Vernier Force Sensor</b></div><div><span>Context</span><b>Wheaton College</b></div><div><span>Question</span><b>Incline Safety</b></div></div></section>
   <section class="p-sec"><div class="wrap p-cols">
     <h2 class="reveal">Overview</h2>
-    <div class="reveal">
-      <p>An experiment designed around a Vernier force sensor to evaluate static friction and what it means for safe incline angles.</p>
-      <p class="note">[Add: the specific surfaces/materials tested and the safety question you set out to answer.]</p>
+    <div class="reveal prose">
+      <p>This investigation used a Vernier force sensor to measure static friction and to determine how steep an incline can be before an object begins to slide. The goal was to turn a physics idea into a design decision: given the measured friction, what incline angle is safe?</p>
+      <p>The full lab report and photographs of the setup will be added to this page soon.</p>
     </div>
   </div></section>
-
   <section class="p-sec alt"><div class="wrap p-cols">
+    <h2 class="reveal">Background</h2>
+    <div class="reveal prose">
+      <p>Static friction resists the start of motion between two surfaces. Its maximum value is proportional to the normal force:</p>
+      <p class="eq">f<sub>s,max</sub> = μ<sub>s</sub> N</p>
+      <p>On an incline, an object is on the verge of sliding when the component of gravity along the slope equals the maximum static friction, which gives:</p>
+      <p class="eq">tan θ<sub>max</sub> = μ<sub>s</sub></p>
+      <p>So once μ<sub>s</sub> is measured, the largest angle at which an object stays put is θ<sub>max</sub> = arctan(μ<sub>s</sub>).</p>
+    </div>
+  </div></section>
+  <section class="p-sec"><div class="wrap p-cols">
     <h2 class="reveal">Method</h2>
-    <div class="reveal">
-      <ul>
-        <li><b>Setup:</b> [Add: apparatus, sensor mounting, surfaces.]</li>
-        <li><b>Procedure:</b> [Add: trials, controls, how force was measured.]</li>
-        <li><b>Analysis:</b> [Add: coefficient of static friction, uncertainty, incline angle.]</li>
-      </ul>
+    <div class="reveal prose">
+      <ol class="steps">
+        <li>Mounted the Vernier force sensor and attached it to the test object with a light string so it could pull parallel to the surface.</li>
+        <li>Measured the object’s mass to find its weight and normal force.</li>
+        <li>Pulled slowly and steadily while recording force over time, and took the peak force just before the object slipped as the maximum static friction.</li>
+        <li>Repeated the trials to check consistency and calculated μ<sub>s</sub> = f<sub>s,max</sub> / N for each.</li>
+        <li>Used the average μ<sub>s</sub> to calculate the maximum safe incline angle.</li>
+      </ol>
+      <p class="note">[Add: the specific object, surface materials, and number of trials you used.]</p>
     </div>
   </div></section>
-
-  <section class="p-sec"><div class="wrap">
-    <div class="gallery">
-      <div class="img-slot g1 reveal" style="--img:url('images/friction-1.jpg')"></div>
-      <div class="img-slot g2 reveal" style="--img:url('images/friction-2.jpg')"></div>
-      <div class="img-slot g3 reveal" style="--img:url('images/friction-3.jpg')"></div>
-    </div>
-    <div class="p-cols">
-      <h2 class="reveal">Findings</h2>
-      <div class="reveal"><p class="note">[Add: your measured results, data table or graph image, and conclusion.]</p></div>
+  <section class="p-sec alt"><div class="wrap p-cols">
+    <h2 class="reveal">Data & Results</h2>
+    <div class="reveal prose">
+      <table class="dtable">
+        <thead><tr><th>Trial</th><th>Peak Force (N)</th><th>Normal Force (N)</th><th>μ<sub>s</sub></th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>[Add]</td><td>[Add]</td><td>[Add]</td></tr>
+          <tr><td>2</td><td>[Add]</td><td>[Add]</td><td>[Add]</td></tr>
+          <tr><td>3</td><td>[Add]</td><td>[Add]</td><td>[Add]</td></tr>
+          <tr class="avg"><td>Average</td><td></td><td></td><td>[Add]</td></tr>
+        </tbody>
+      </table>
+      <p class="note">[Add: your measured values, the resulting maximum safe angle, and a force-vs-time graph.]</p>
     </div>
   </div></section>
+  <section class="p-sec"><div class="wrap p-cols">
+    <h2 class="reveal">Discussion</h2>
+    <div class="reveal prose">
+      <p>The peak in the force-time graph marks the transition from static to kinetic friction, which is why the sensor is well suited to this experiment. Likely sources of error include pulling at an angle to the surface, pulling unevenly, and surface contamination or wear between trials.</p>
+      <p>Because friction depends on surface condition, a real safety limit should include a margin below the calculated angle.</p>
+      <p class="note">[Add: your conclusions, uncertainty, and what you would improve.]</p>
+      <span class="btn btn-dark disabled">Lab Report: Coming Soon</span>
+    </div>
+  </div></section>
+  <section class="p-sec"><div class="wrap"><div class="figs"><figure class="fig"><div class="img-slot" style="--img:url('images/friction-1.jpg')"></div><figcaption>[Photo coming soon] Experimental setup.</figcaption></figure><figure class="fig"><div class="img-slot" style="--img:url('images/friction-2.jpg')"></div><figcaption>[Photo coming soon] Force sensor and test object.</figcaption></figure></div></div></section>
 
   <a class="next" href="materials.html"><span>Next Project</span><h3>Materials Strength &amp; Additive Manufacturing →</h3></a>
   <script src="script.js"></script>
