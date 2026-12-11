@@ -1,7 +1,7 @@
 :root{
   --navy:#192C4E; --navy-deep:#0E1B33; --orange:#D1501F; --orange-soft:#e8703f;
   --ink:#0E1B33; --paper:#F6F4EF; --muted:#5b6882;
-  --serif:'Fraunces',Georgia,serif; --sans:'Inter',system-ui,sans-serif; --mono:'JetBrains Mono',monospace;
+  --serif:'Archivo',system-ui,sans-serif; --sans:'Inter',system-ui,sans-serif; --mono:'JetBrains Mono',monospace;
   --ease:cubic-bezier(.22,.8,.24,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -172,6 +172,8 @@ h1,h2,h3{font-family:var(--serif);letter-spacing:-.025em;line-height:1.02}
 .beyond-inner{display:flex;align-items:center;justify-content:space-between;gap:3rem;width:min(1280px,92%)}
 .logo-card{flex:0 0 auto;width:clamp(150px,22vw,260px);aspect-ratio:1;background:#fff;border-radius:50%;padding:1.2rem;display:grid;place-items:center;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
 .logo-card img{max-height:100%;object-fit:contain}
+em{font-style:normal}
+.hero h1 em{color:var(--orange)}
 /* project pages */
 .prose a.btn{margin-top:.6rem}
 .btn-dark{background:var(--navy);border-color:var(--navy);color:#fff}

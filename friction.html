@@ -7,7 +7,7 @@
   <meta name="description" content="Project case study by Joshua Sfura.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -18,69 +18,77 @@
     <nav><a href="index.html#projects">Projects</a><a href="index.html#about">About</a><a href="index.html#contact" class="btn btn-sm">Contact</a></nav>
   </header>
   <section class="p-hero">
-    <div class="img-slot" style="--img:url('images/friction-cover.jpg')" data-parallax="0.2"></div>
+    <div class="img-slot" style="--img:url('images/friction-cover.png')" data-parallax="0.2"></div>
     <div class="wrap">
       <a class="back" href="index.html#projects">← All Projects</a>
       <p class="eyebrow">Project 02</p>
       <h1>Static Friction Investigation</h1>
     </div>
   </section>
-  <section class="meta"><div class="wrap"><div><span>Focus</span><b>Experimental Design</b></div><div><span>Instrument</span><b>Vernier Force Sensor</b></div><div><span>Context</span><b>Wheaton College</b></div><div><span>Question</span><b>Incline Safety</b></div></div></section>
+  <section class="meta"><div class="wrap"><div><span>Course</span><b>Physics 231</b></div><div><span>Instrument</span><b>Vernier Force Sensor</b></div><div><span>Tests</span><b>9 Shoe/Floor Combos</b></div><div><span>Question</span><b>Safe Floor Slope</b></div></div></section>
   <section class="p-sec"><div class="wrap p-cols">
     <h2 class="reveal">Overview</h2>
     <div class="reveal prose">
-      <p>This investigation used a Vernier force sensor to measure static friction and to determine how steep an incline can be before an object begins to slide. The goal was to turn a physics idea into a design decision: given the measured friction, what incline angle is safe?</p>
-      <p>The full lab report and photographs of the setup will be added to this page soon.</p>
+      <p>For this Physics 231 lab, my team investigated how shoe type and floor surface affect static friction, and how steeply a church or chapel floor could slope before people start to lose traction. We tested three shoes on three floor types: nine shoe and surface combinations, with five trials each.</p>
+      <p>Using a Vernier force sensor, we measured the force needed to start each shoe moving, calculated the coefficient of static friction, and converted it to a maximum incline angle.</p>
+      <a class="btn btn-dark" href="Friction-Lab-Report.pdf" target="_blank" rel="noopener">Read Full Lab Report (PDF)</a>
+      <p class="note">Team project with Stephen Gordon and Matthew Fite.</p>
     </div>
   </div></section>
   <section class="p-sec alt"><div class="wrap p-cols">
     <h2 class="reveal">Background</h2>
     <div class="reveal prose">
-      <p>Static friction resists the start of motion between two surfaces. Its maximum value is proportional to the normal force:</p>
+      <p>Maximum static friction is proportional to the normal force:</p>
       <p class="eq">f<sub>s,max</sub> = μ<sub>s</sub> N</p>
-      <p>On an incline, an object is on the verge of sliding when the component of gravity along the slope equals the maximum static friction, which gives:</p>
-      <p class="eq">tan θ<sub>max</sub> = μ<sub>s</sub></p>
-      <p>So once μ<sub>s</sub> is measured, the largest angle at which an object stays put is θ<sub>max</sub> = arctan(μ<sub>s</sub>).</p>
+      <p>On a level floor with a horizontal pull, N = mg, so μ<sub>s</sub> = f<sub>s,max</sub> / (mg). On an incline, N = mg cos θ, and at the slipping threshold mg sin θ = μ<sub>s</sub> mg cos θ, which gives:</p>
+      <p class="eq">θ<sub>max</sub> = arctan(μ<sub>s</sub>)</p>
     </div>
   </div></section>
   <section class="p-sec"><div class="wrap p-cols">
     <h2 class="reveal">Method</h2>
     <div class="reveal prose">
       <ol class="steps">
-        <li>Mounted the Vernier force sensor and attached it to the test object with a light string so it could pull parallel to the surface.</li>
-        <li>Measured the object’s mass to find its weight and normal force.</li>
-        <li>Pulled slowly and steadily while recording force over time, and took the peak force just before the object slipped as the maximum static friction.</li>
-        <li>Repeated the trials to check consistency and calculated μ<sub>s</sub> = f<sub>s,max</sub> / N for each.</li>
-        <li>Used the average μ<sub>s</sub> to calculate the maximum safe incline angle.</li>
+        <li>Weighed each shoe and checked that the floor was level. The force sensor was zeroed before every trial.</li>
+        <li>Set Vernier Graphical Analysis to time-based recording at 50 samples per second for 5 seconds, started manually.</li>
+        <li>Attached the sensor and pulled each shoe as horizontally as possible while the software recorded force over time.</li>
+        <li>Ran 5 trials per setup, dusting off the soles before and after every trial. Trials with early pulling or no clear peak were redone.</li>
+        <li>Tested a men’s sneaker, a men’s dress shoe, and a women’s dress shoe on carpet, hardwood, and laminate.</li>
+        <li>Took the peak force before sliding as f<sub>s,max</sub>, calculated μ<sub>s</sub> with its standard error, and used the lowest result to estimate the maximum safe floor angle.</li>
       </ol>
-      <p class="note">[Add: the specific object, surface materials, and number of trials you used.]</p>
     </div>
   </div></section>
+  <section class="p-sec"><div class="wrap"><div class="figs"><figure class="fig hero"><div class="img-slot contain" style="--img:url('images/friction-force-graph.png')" role="img" aria-label="Sample force-time graph (sneaker on carpet): force rises to a peak of 4.28 N at about 1.18 s, then drops once the shoe slips."></div><figcaption>Sample force-time graph (sneaker on carpet): force rises to a peak of 4.28 N at about 1.18 s, then drops once the shoe slips.</figcaption></figure><figure class="fig hero"><div class="img-slot contain" style="--img:url('images/friction-data-table.png')" role="img" aria-label="Spreadsheet of trial forces, averages, standard errors, coefficients of static friction, and maximum incline for each floor."></div><figcaption>Spreadsheet of trial forces, averages, standard errors, coefficients of static friction, and maximum incline for each floor.</figcaption></figure></div></div></section>
   <section class="p-sec alt"><div class="wrap p-cols">
-    <h2 class="reveal">Data & Results</h2>
+    <h2 class="reveal">Results</h2>
     <div class="reveal prose">
+      <p>Coefficients of static friction (average of 5 trials):</p>
       <table class="dtable">
-        <thead><tr><th>Trial</th><th>Peak Force (N)</th><th>Normal Force (N)</th><th>μ<sub>s</sub></th></tr></thead>
+        <thead><tr><th>Shoe</th><th>Wood</th><th>Carpet</th><th>Laminate</th></tr></thead>
         <tbody>
-          <tr><td>1</td><td>[Add]</td><td>[Add]</td><td>[Add]</td></tr>
-          <tr><td>2</td><td>[Add]</td><td>[Add]</td><td>[Add]</td></tr>
-          <tr><td>3</td><td>[Add]</td><td>[Add]</td><td>[Add]</td></tr>
-          <tr class="avg"><td>Average</td><td></td><td></td><td>[Add]</td></tr>
+          <tr><td>Men’s dress shoe</td><td>1.76</td><td>2.00</td><td>1.36</td></tr>
+          <tr><td>Women’s dress shoe</td><td>0.52</td><td>0.50</td><td>0.53</td></tr>
+          <tr><td>Men’s sneaker</td><td>1.03</td><td>0.78</td><td>0.98</td></tr>
         </tbody>
       </table>
-      <p class="note">[Add: your measured values, the resulting maximum safe angle, and a force-vs-time graph.]</p>
+      <p>The women’s dress shoe had the lowest friction on every surface, so it set the safe limit. Its maximum incline angles were:</p>
+      <table class="dtable">
+        <thead><tr><th>Floor</th><th>Max Angle</th></tr></thead>
+        <tbody>
+          <tr><td>Wood</td><td>27.0°</td></tr>
+          <tr><td>Carpet</td><td>26.1°</td></tr>
+          <tr><td>Laminate</td><td>27.8°</td></tr>
+        </tbody>
+      </table>
     </div>
   </div></section>
+  <section class="p-sec"><div class="wrap"><div class="figs"><figure class="fig "><div class="img-slot contain" style="--img:url('images/friction-cf-dress-men.png')" role="img" aria-label="Static friction coefficient by floor: men’s dress shoe."></div><figcaption>Static friction coefficient by floor: men’s dress shoe.</figcaption></figure><figure class="fig "><div class="img-slot contain" style="--img:url('images/friction-cf-dress-women.png')" role="img" aria-label="Static friction coefficient by floor: women’s dress shoe."></div><figcaption>Static friction coefficient by floor: women’s dress shoe.</figcaption></figure><figure class="fig "><div class="img-slot contain" style="--img:url('images/friction-cf-sneaker.png')" role="img" aria-label="Static friction coefficient by floor: men’s sneaker."></div><figcaption>Static friction coefficient by floor: men’s sneaker.</figcaption></figure><figure class="fig "><div class="img-slot contain" style="--img:url('images/friction-max-angle.png')" role="img" aria-label="Maximum angle before slipping for the women’s dress shoe, with error bars."></div><figcaption>Maximum angle before slipping for the women’s dress shoe, with error bars.</figcaption></figure></div></div></section>
   <section class="p-sec"><div class="wrap p-cols">
-    <h2 class="reveal">Discussion</h2>
+    <h2 class="reveal">Discussion & Conclusion</h2>
     <div class="reveal prose">
-      <p>The peak in the force-time graph marks the transition from static to kinetic friction, which is why the sensor is well suited to this experiment. Likely sources of error include pulling at an angle to the surface, pulling unevenly, and surface contamination or wear between trials.</p>
-      <p>Because friction depends on surface condition, a real safety limit should include a margin below the calculated angle.</p>
-      <p class="note">[Add: your conclusions, uncertainty, and what you would improve.]</p>
-      <span class="btn btn-dark disabled">Lab Report: Coming Soon</span>
+      <p>Force rose to a peak and then dropped once each shoe started sliding, which is consistent with kinetic friction being lower than static friction. Pulling slightly upward changed the normal force, tension on the sensor before pulling began forced some trials to be redone, and dust and sole wear were possible sources of error. We dusted the soles before every trial to reduce this.</p>
+      <p>We concluded that, under clean conditions, a church or chapel floor could slope roughly <b>25° to 29°</b> depending on the material before slipping becomes a concern. Real floors have dust, so these results are hypothetical upper limits, and some shoes may be even more slippery than the ones we tested.</p>
     </div>
   </div></section>
-  <section class="p-sec"><div class="wrap"><div class="figs"><figure class="fig"><div class="img-slot" style="--img:url('images/friction-1.jpg')"></div><figcaption>[Photo coming soon] Experimental setup.</figcaption></figure><figure class="fig"><div class="img-slot" style="--img:url('images/friction-2.jpg')"></div><figcaption>[Photo coming soon] Force sensor and test object.</figcaption></figure></div></div></section>
 
   <a class="next" href="materials.html"><span>Next Project</span><h3>Materials Strength &amp; Additive Manufacturing →</h3></a>
   <script src="script.js"></script>

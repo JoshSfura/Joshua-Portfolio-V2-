@@ -7,7 +7,7 @@
   <meta name="description" content="Project case study by Joshua Sfura.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -25,12 +25,12 @@
       <h1>Materials Strength &amp; Additive Manufacturing</h1>
     </div>
   </section>
-  <section class="meta"><div class="wrap"><div><span>Test</span><b>3-Point Bend</b></div><div><span>Infill</span><b>100%</b></div><div><span>Variables</span><b>Shape &amp; Printer</b></div><div><span>Context</span><b>Wheaton College</b></div></div></section>
+  <section class="meta"><div class="wrap"><div><span>Test</span><b>3-Point Bend</b></div><div><span>Infill</span><b>100%</b></div><div><span>Variables</span><b>Shape &amp; Printer</b></div><div><span>Lab</span><b>Wheaton Engineering</b></div></div></section>
   <section class="p-sec"><div class="wrap p-cols">
     <h2 class="reveal">Overview</h2>
     <div class="reveal prose">
-      <p>This project compared the strength of 3D-printed beams of different shapes, printed on different printers, using a three-point bending test. Every beam was printed at 100% infill, so differences in strength came from geometry and the printing process rather than from the amount of material.</p>
-      <p>The aim was to see how cross-sectional shape and printer affect how much load a beam carries before it breaks.</p>
+      <p>This project compared the strength of 3D-printed beams with different cross-sectional shapes, printed on different printers, using a three-point bending test. Every beam was printed at 100% infill, so differences in strength came from geometry and the printing process rather than the amount of material.</p>
+      <p>Testing took place in the Wheaton Engineering Lab on 12/8/2026 under the supervision of Dr. Anderson.</p>
     </div>
   </div></section>
   <section class="p-sec alt"><div class="wrap p-cols">
@@ -38,44 +38,37 @@
     <div class="reveal prose">
       <p>In a three-point bend test, a beam rests on two supports and a load is applied at its midpoint until it fails. For a simply supported beam, the maximum bending moment is at midspan:</p>
       <p class="eq">M = F L / 4 &nbsp;&nbsp;&nbsp; σ = M c / I</p>
-      <p>Here F is the load, L is the support span, c is the distance from the neutral axis to the outer surface, and I is the second moment of area. Two beams with the same amount of material can have very different values of I, which is why shape matters so much.</p>
-      <p>3D-printed parts add another variable: they are built in layers, so strength depends on layer bonding, print orientation, and the printer itself.</p>
+      <p>Here F is the load, L is the support span, c is the distance from the neutral axis to the outer surface, and I is the second moment of area (moment of inertia). Beams with the same amount of material can have very different values of I, which is why shape matters. Printed parts add more variables, since they are built in layers and depend on layer bonding, orientation, and the printer.</p>
     </div>
   </div></section>
-  <section class="p-sec"><div class="wrap"><div class="figs"><figure class="fig hero"><div class="img-slot" style="--img:url('images/3Dprint1.jpg')" role="img" aria-label="A beam after failure in the three-point bend test."></div><figcaption>A beam after failure in the three-point bend test.</figcaption></figure><figure class="fig "><div class="img-slot" style="--img:url('images/ultimaker.webp')" role="img" aria-label="The Ultimaker 3D printer used to print test beams."></div><figcaption>The Ultimaker 3D printer used to print test beams.</figcaption></figure><figure class="fig "><div class="img-slot contain" style="--img:url('images/beam-design.png')" role="img" aria-label="The beam in slicing software, showing how it will be printed."></div><figcaption>The beam in slicing software, showing how it will be printed.</figcaption></figure><figure class="fig "><div class="img-slot contain" style="--img:url('images/beam-dimensions.png')" role="img" aria-label="Cutout showing the beam’s cross-section and dimensions."></div><figcaption>Cutout showing the beam’s cross-section and dimensions.</figcaption></figure></div></div></section>
+  <section class="p-sec"><div class="wrap"><div class="figs"><figure class="fig hero"><div class="img-slot" style="--img:url('images/broken-beam.jpg')" role="img" aria-label="A printed beam after failure in the three-point bend test."></div><figcaption>A printed beam after failure in the three-point bend test.</figcaption></figure><figure class="fig "><div class="img-slot" style="--img:url('images/ultimaker.webp')" role="img" aria-label="The Ultimaker 3D printer used to print test beams."></div><figcaption>The Ultimaker 3D printer used to print test beams.</figcaption></figure><figure class="fig "><div class="img-slot contain" style="--img:url('images/beam-design.png')" role="img" aria-label="The beam in slicing software, showing how it will be printed."></div><figcaption>The beam in slicing software, showing how it will be printed.</figcaption></figure><figure class="fig "><div class="img-slot contain" style="--img:url('images/beam-dimensions.png')" role="img" aria-label="Cutout showing the beam’s cross-section and dimensions."></div><figcaption>Cutout showing the beam’s cross-section and dimensions.</figcaption></figure></div></div></section>
   <section class="p-sec"><div class="wrap p-cols">
     <h2 class="reveal">Method</h2>
     <div class="reveal prose">
       <ol class="steps">
-        <li>Designed beams with several cross-sectional shapes in CAD.</li>
+        <li>Designed beams with four cross-sectional shapes: a wide flat rectangle, a square, a triangle, and a tall rectangle.</li>
         <li>Prepared each beam in slicing software at 100% infill and reviewed the print layout.</li>
         <li>Printed the beams on different printers, including the Ultimaker.</li>
-        <li>Supported each beam at two points and applied a load at midspan until it broke, recording the maximum load.</li>
-        <li>Compared results across shapes and printers.</li>
+        <li>Supported each beam at two points and loaded it at midspan until it broke, recording the load at failure in pounds-force.</li>
+        <li>Calculated the moment of inertia of each cross-section and plotted load at failure against it.</li>
       </ol>
-      <p class="note">[Add: material, beam dimensions, span length, printer names, and test machine.]</p>
     </div>
   </div></section>
+  <section class="p-sec"><div class="wrap"><div class="figs"><figure class="fig hero"><div class="img-slot" style="--img:url('images/3d-print-test1.jpg')" role="img" aria-label="Table of results from the break testing."></div><figcaption>Table of results from the break testing.</figcaption></figure><figure class="fig hero"><div class="img-slot" style="--img:url('images/3d-print-graph.jpg')" role="img" aria-label="Load at failure (lbf) vs. moment of inertia (mm⁴), with linear fit y = 0.0755x + 72.303, R² = 0.7277."></div><figcaption>Load at failure (lbf) vs. moment of inertia (mm⁴), with linear fit y = 0.0755x + 72.303, R² = 0.7277.</figcaption></figure></div></div></section>
   <section class="p-sec alt"><div class="wrap p-cols">
     <h2 class="reveal">Results</h2>
     <div class="reveal prose">
-      <table class="dtable">
-        <thead><tr><th>Shape</th><th>Printer</th><th>Max Load (N)</th><th>Failure Mode</th></tr></thead>
-        <tbody>
-          <tr><td>[Add]</td><td>[Add]</td><td>[Add]</td><td>[Add]</td></tr>
-          <tr><td>[Add]</td><td>[Add]</td><td>[Add]</td><td>[Add]</td></tr>
-          <tr><td>[Add]</td><td>[Add]</td><td>[Add]</td><td>[Add]</td></tr>
-        </tbody>
-      </table>
-      <p class="note">[Add: which shape and printer performed best, and more photos of the tested beams.]</p>
+      <p>Load at failure ranged from roughly 80 lbf to about 205 lbf. Beams with the largest moment of inertia (the tall rectangle, I of about 1700 mm⁴) carried the highest loads, and the wide flat rectangle (I of about 400 mm⁴) carried the lowest.</p>
+      <p>A linear fit of load against moment of inertia gave:</p>
+      <p class="eq">Load = 0.0755 I + 72.3 &nbsp;&nbsp; (R² = 0.73)</p>
+      <p>The trend is clear but with scatter, so I explains much of the strength but not all of it.</p>
     </div>
   </div></section>
   <section class="p-sec"><div class="wrap p-cols">
     <h2 class="reveal">Discussion</h2>
     <div class="reveal prose">
-      <p>Beam geometry should strongly affect strength because it changes the second moment of area, so a shape that places material farther from the neutral axis resists bending better. Differences between printers point to the effect of print quality, layer adhesion, and calibration.</p>
-      <p>Failures in printed beams often start at layer boundaries or at the tension side of the beam, so print orientation also matters. A fair comparison needs the same material, span, and loading speed for every beam.</p>
-      <p class="note">[Add: your conclusions based on the data, sources of error, and what you would test next.]</p>
+      <p>The results support the bending theory: stiffer, higher-I cross-sections resisted more load, because material placed farther from the neutral axis resists bending better. An R² of about 0.73 suggests that other factors also mattered, such as differences between printers, layer adhesion, print orientation, and small flaws in individual beams.</p>
+      <p>Shape alone is therefore a strong design lever for printed parts, but a reliable design still needs a safety factor to cover print variability. With more beams per shape and per printer, the effect of each printer could be separated from the effect of geometry.</p>
     </div>
   </div></section>
 
